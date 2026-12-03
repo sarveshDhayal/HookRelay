@@ -25,7 +25,7 @@
     "min-heap",
     "circuit-breaker"
   ],
-  "author": "3rd-year CS & AI Student",
+  "author": "Sarvesh Kumar (3rd-year CS & AI Student)",
   "license": "MIT",
   "dependencies": {
     "@prisma/client": "^5.22.0",

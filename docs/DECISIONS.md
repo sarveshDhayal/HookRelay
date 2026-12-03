@@ -1,6 +1,6 @@
 # Architecture & Engineering Decisions (HookRelay)
 
-*Maintained by a 3rd-year CS & AI student building a practical webhook delivery platform.*
+*Maintained by Sarvesh Kumar (3rd-year CS & AI student) building a practical webhook delivery platform.*
 
 ---
 

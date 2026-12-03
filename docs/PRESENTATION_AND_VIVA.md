@@ -2,6 +2,8 @@
 
 *A master study and presentation kit for college capstone evaluation, external viva examination, and technical project defense.*
 
+**Presenter / Author:** Sarvesh Kumar (3rd-Year B.Tech CS & AI)
+
 ---
 
 ## 🎯 Quick Links & Resources Created in Repository
@@ -39,7 +41,7 @@
 ## 🎙️ Slide-by-Slide Presentation Script (What to Speak in Front of Evaluators)
 
 ### Slide 1: Title & Introduction
-> **English:** "Good morning respected evaluators. Today I am presenting HookRelay, an enterprise-grade webhook delivery and observability platform. Webhooks are the backbone of modern distributed systems, used by Stripe, GitHub, and Shopify to communicate asynchronous events. However, building reliable webhooks is difficult because external receivers can hang, fail, or be exploited. HookRelay bridges core academic computer science—such as binary priority queues, database normalization, and network security—with production-grade software engineering."
+> **English:** "Good morning respected evaluators. My name is Sarvesh Kumar, and today I am presenting HookRelay, an enterprise-grade webhook delivery and observability platform. Webhooks are the backbone of modern distributed systems, used by Stripe, GitHub, and Shopify to communicate asynchronous events. However, building reliable webhooks is difficult because external receivers can hang, fail, or be exploited. HookRelay bridges core academic computer science—such as binary priority queues, database normalization, and network security—with production-grade software engineering."
 > 
 > **Hinglish Summary:** "HookRelay ek fault-tolerant webhook delivery platform hai. Ye external servers ko reliable tareeqe se event webhooks deliver karta hai, bina main server ko block kiye, custom DSA aur 3NF database architecture ke sath."
 

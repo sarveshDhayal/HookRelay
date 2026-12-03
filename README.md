@@ -11,7 +11,7 @@
 
 ## 1. What is HookRelay & Why I Built It
 
-As a 3rd-year Computer Science & AI student, I built **HookRelay** as a capstone resume project to bridge university coursework concepts with real-world distributed systems engineering. 
+As a 3rd-year Computer Science & AI student, I (**Sarvesh Kumar**) built **HookRelay** as a capstone resume project to bridge university coursework concepts with real-world distributed systems engineering. 
 
 When modern applications send webhooks (like Stripe processing payments or GitHub notifying CI servers), external subscriber endpoints frequently crash, experience network partitions, or suffer database deadlocks. If the sending system drops failed requests or hammers the recovering subscriber without backoff, data is lost and services crash again.
 
@@ -212,4 +212,4 @@ In my engineering decisions log ([docs/DECISIONS.md](docs/DECISIONS.md)), I docu
 ---
 
 ## 10. License
-MIT License. Built for learning and academic demonstration.
+MIT License. Built by **Sarvesh Kumar** for learning and academic demonstration.
